@@ -2,7 +2,7 @@ Given a positive number R in a quadratic extension field F of a field B, find it
 root or proove that R has no square root. We assume that taking square roots in the field B
 is given.
 
-##Algorithm [^kaseorg]
+##Algorithm [1]
 Let B be a field, let r ∈ B a non-square element of B (i.e. ∄ x ∈ B: x² = r)
 
 Let F = B[√r] a the quadratic extension of B containing the square root of r.
@@ -78,4 +78,4 @@ m = 9 - 4⋅2 = 1 has a square root n=1 in ℚ.
 We therefore set X = b/(2v) + v√r = -1 + 1√2 = √2 - 1 and verify that indeed (√2 - 1) > 0 and (√2 - 1)² = 3 - 2√2.
 
 #References
-[^kaseorg]: Anders Kaseorg: constructible, https://github.com/andersk/haskell-constructible 
+1. Anders Kaseorg: constructible, https://github.com/andersk/haskell-constructible 
