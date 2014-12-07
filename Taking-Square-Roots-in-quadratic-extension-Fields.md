@@ -23,16 +23,6 @@ Otherwise R has no square root in B.
 
 
 ## Correctness
-Assume X = u + v√r and R = a + b√r = X².
-
-(u + v√r)² = u² + v²r + 2uv√r 
-
-therefore
-
-a = u² + v²r and
-
-b = 2uv
-
 ###Claim 1
 If m has no square root in B, then R has no square root in F.
 
