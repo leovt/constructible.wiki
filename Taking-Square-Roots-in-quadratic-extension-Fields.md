@@ -15,7 +15,7 @@ If m has no square root in B, then R has no square root in F.
 
 Otherwise let n = √m
 
-If (n+a)/2 has a square root u in B then X = u + b/(2u) √r is the square root of R.
+If (n+a)/2 has a square root u in B then X = u + b/(2u)√r is the square root of R.
 
 If (n+a)/(2r) has a square root v in B then X = b/(2v) + v√r is the square root of R.
 
