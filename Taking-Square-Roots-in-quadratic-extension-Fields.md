@@ -1,4 +1,3 @@
-##Aim
 Given a positive number R ∈ F find its square root X or proove that R admits no square root.
 We assume that it is possible to take square roots in the field B.
 
