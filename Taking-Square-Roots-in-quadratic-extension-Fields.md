@@ -1,5 +1,6 @@
-Given a positive number R ∈ F find its square root X or proove that R admits no square root.
-We assume that it is possible to take square roots in the field B.
+Given a positive number R in a quadratic extension field F of a field B, find its square 
+root or proove that R has no square root. We assume that taking square roots in the field B
+is given.
 
 ##Algorithm
 Let B be a field, let r ∈ B a non-square element of B (i.e. ∄ x ∈ B: x² = r)
