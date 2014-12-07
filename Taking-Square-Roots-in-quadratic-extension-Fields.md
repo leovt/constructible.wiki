@@ -77,3 +77,5 @@ m = 9 - 4⋅2 = 1 has a square root n=1 in ℚ.
 
 We therefore set X = b/(2v) + v√r = -1 + 1√2 = √2 - 1 and verify that indeed (√2 - 1) > 0 and (√2 - 1)² = 3 - 2√2.
 
+#References
+1. Anders Kaseorg: constructible, https://github.com/andersk/haskell-constructible 
