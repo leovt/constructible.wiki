@@ -37,7 +37,16 @@ b = 2uv
 If m has no square root in B, then R has no square root in F.
 
 ###Proof 1
-We proove the converse: if R has a square root in F (i.e. X as above) then m has a square root in B.
+We proove the converse: if R has a square root X in F then m has a square root in B.
+Assume X = u + v√r and R = a + b√r = X².
+
+(u + v√r)² = u² + v²r + 2uv√r 
+
+therefore
+
+a = u² + v²r and
+
+b = 2uv
 
 m = a² - b²r = (u² + v²r)² - (2uv)² = (u⁴ + v⁴r² - 2u²v²r) = (u² - v²r)². ∎
 
