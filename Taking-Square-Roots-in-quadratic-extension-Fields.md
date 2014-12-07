@@ -79,4 +79,5 @@ We therefore set X = b/(2v) + v√r = -1 + 1√2 = √2 - 1 and verify that inde
 
 #References
 1. Anders Kaseorg: constructible, https://github.com/andersk/haskell-constructible 
+
    An implementation of constructible numbers in Haskell, including this algorithm.
